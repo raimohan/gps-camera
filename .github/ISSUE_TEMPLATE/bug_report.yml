@@ -1,0 +1,25 @@
+name: Bug report
+description: Report a reproducible problem
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: input
+    id: device
+    attributes:
+      label: Phone, Android version and app version
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce the issue?
+      description: Include lens, ratio, resolution, frame rate, sound and stamp settings if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What did you expect and what happened?
+      description: Remove private coordinates, routes and personal media from examples.
+    validations:
+      required: true

@@ -1,0 +1,12 @@
+GPS Camera
+Copyright 2026 Mohan Singh Shekhawat
+
+The application source is licensed under Apache 2.0. The Gradle wrapper
+is provided by Gradle, Inc. under the Apache License 2.0.
+
+The screenshots show a sample photo of Hawa Mahal by Yishnu Pramanik
+under the Unsplash License. Street map © OpenStreetMap contributors
+(ODbL). Sentinel-2 cloudless by EOX IT Services GmbH, containing
+modified Copernicus Sentinel data 2016 (CC BY 4.0). Weather estimates
+by Open-Meteo (CC BY 4.0). Maps have been cropped and annotated.
+For source links, credits and terms, see README.md and docs/user-guide.md.

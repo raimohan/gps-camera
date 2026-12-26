@@ -1,0 +1,12 @@
+name: Feature request
+description: Suggest a camera, gallery or location improvement
+title: "[Feature] "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Which task would this make easier?
+      description: Describe what you do today and how the new control would work.
+    validations:
+      required: true
